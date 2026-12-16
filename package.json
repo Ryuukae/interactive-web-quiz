@@ -77,7 +77,7 @@
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-jsdoc": "^50.8.0",
-    "globals": "^17.10.0",
+    "globals": "^17.15.0",
     "html-validate": "^10.9.0",
     "husky": "^9.0.0",
     "jsdom": "^30.0.1",
